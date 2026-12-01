@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "academycraft:brain_component"
+    },
+    "I": {
+      "item": "academycraft:info_component"
+    },
+    "E": {
+      "item": "academycraft:energy_convert_component"
+    },
+    "M": {
+      "item": "academycraft:matrix_core"
+    },
+    "B": {
+      "tag": "minecraft:beds"
+    },
+    "P": {
+      "item": "academycraft:servo_motor"
+    },
+    "N": {
+      "item": "academycraft:crystal_normal"
+    },
+    "F": {
+      "item": "academycraft:machine_frame"
+    },
+    "R": {
+      "item": "academycraft:circuit_board"
+    }
+  },
+  "pattern": [
+    "AIE",
+    "MBP",
+    "NFR"
+  ],
+  "result": {
+    "id": "academycraft:ability_developer",
+    "count": 1
+  }
+}

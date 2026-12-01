@@ -1,0 +1,28 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:implant_calc_coprocessor",
+  "time": 900,
+  "pattern": [
+    "KCK",
+    "DRD",
+    "KCK"
+  ],
+  "key": {
+    "C": {
+      "item": "academycraft:circuit_board"
+    },
+    "D": {
+      "item": "academycraft:data_chip"
+    },
+    "K": {
+      "item": "academycraft:calc_chip"
+    },
+    "R": {
+      "item": "academycraft:robot_core"
+    }
+  },
+  "result": {
+    "id": "academycraft:implant_calc_coprocessor",
+    "count": 1
+  }
+}

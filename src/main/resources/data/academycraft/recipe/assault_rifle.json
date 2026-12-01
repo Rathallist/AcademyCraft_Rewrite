@@ -1,0 +1,31 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:assault_rifle",
+  "time": 1200,
+  "pattern": [
+    "III",
+    "CRS",
+    "P P"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "C": {
+      "item": "academycraft:circuit_board"
+    },
+    "R": {
+      "item": "academycraft:robot_core"
+    },
+    "S": {
+      "item": "academycraft:servo_motor"
+    },
+    "P": {
+      "item": "academycraft:reinforced_iron_plate"
+    }
+  },
+  "result": {
+    "id": "academycraft:assault_rifle",
+    "count": 1
+  }
+}

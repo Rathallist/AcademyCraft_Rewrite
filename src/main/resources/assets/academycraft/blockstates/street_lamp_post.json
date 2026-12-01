@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "base=false": {
+      "model": "academycraft:block/street_lamp_post"
+    },
+    "base=true": {
+      "model": "academycraft:block/street_lamp_post_base"
+    }
+  }
+}

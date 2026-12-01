@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "academycraft:patrol_drone",
+    "academycraft:sentry_turret",
+    "academycraft:cleaning_robot",
+    "academycraft:city_security_robot",
+    "academycraft:security_camera"
+  ]
+}

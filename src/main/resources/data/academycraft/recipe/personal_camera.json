@@ -1,0 +1,28 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:personal_camera",
+  "time": 300,
+  "pattern": [
+    "IGI",
+    "RCR",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "C": {
+      "item": "academycraft:circuit_board"
+    }
+  },
+  "result": {
+    "id": "academycraft:personal_camera",
+    "count": 1
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "ambientocclusion": false,
+  "textures": {
+    "w": "academycraft:block/barbed_wire",
+    "particle": "academycraft:block/barbed_wire"
+  },
+  "elements": [
+    {
+      "from": [
+        8,
+        2,
+        6
+      ],
+      "to": [
+        8,
+        14,
+        10
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "east": {
+          "texture": "#w",
+          "uv": [
+            0,
+            2,
+            16,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#w",
+          "uv": [
+            0,
+            2,
+            16,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        8,
+        2,
+        6
+      ],
+      "to": [
+        8,
+        14,
+        10
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -45
+      },
+      "faces": {
+        "east": {
+          "texture": "#w",
+          "uv": [
+            0,
+            2,
+            16,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#w",
+          "uv": [
+            0,
+            2,
+            16,
+            14
+          ]
+        }
+      }
+    }
+  ]
+}

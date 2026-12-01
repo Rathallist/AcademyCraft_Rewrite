@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": { "item": "academycraft:constraint_plate" },
+    "G": { "item": "minecraft:glass" }
+  },
+  "pattern": [
+    " P ",
+    "PGP",
+    " P "
+  ],
+  "result": { "id": "academycraft:matter_unit", "count": 4 }
+}

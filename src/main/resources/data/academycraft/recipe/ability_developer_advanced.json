@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "academycraft:constraint_plate"
+    },
+    "G": {
+      "item": "academycraft:robot_core"
+    },
+    "D": {
+      "item": "academycraft:ability_developer"
+    },
+    "S": {
+      "item": "academycraft:node_standard"
+    },
+    "C": {
+      "item": "academycraft:crystal_pure"
+    },
+    "R": {
+      "item": "academycraft:reso_crystal"
+    }
+  },
+  "pattern": [
+    "PPP",
+    "GDG",
+    "SCR"
+  ],
+  "result": {
+    "id": "academycraft:ability_developer_advanced",
+    "count": 1
+  }
+}

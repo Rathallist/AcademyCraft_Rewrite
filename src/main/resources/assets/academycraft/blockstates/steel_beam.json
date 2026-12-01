@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "academycraft:block/steel_beam"
+    },
+    "axis=z": {
+      "model": "academycraft:block/steel_beam_horizontal",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "academycraft:block/steel_beam_horizontal",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

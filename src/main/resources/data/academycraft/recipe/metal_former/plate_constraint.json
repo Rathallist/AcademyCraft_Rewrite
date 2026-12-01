@@ -1,0 +1,6 @@
+{
+  "type": "academycraft:metal_former",
+  "mode": "PLATE",
+  "ingredient": { "item": "academycraft:constraint_ingot" },
+  "result": { "id": "academycraft:constraint_plate", "count": 1 }
+}

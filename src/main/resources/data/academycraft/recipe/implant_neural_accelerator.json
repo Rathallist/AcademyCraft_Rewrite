@@ -1,0 +1,28 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:implant_neural_accelerator",
+  "time": 1200,
+  "pattern": [
+    "NCN",
+    "KRK",
+    "NCN"
+  ],
+  "key": {
+    "C": {
+      "item": "academycraft:circuit_board"
+    },
+    "K": {
+      "item": "academycraft:calc_chip"
+    },
+    "N": {
+      "item": "academycraft:neural_imprint_chip"
+    },
+    "R": {
+      "item": "academycraft:robot_core"
+    }
+  },
+  "result": {
+    "id": "academycraft:implant_neural_accelerator",
+    "count": 1
+  }
+}

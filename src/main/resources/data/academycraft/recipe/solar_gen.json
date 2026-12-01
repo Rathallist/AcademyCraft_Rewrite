@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": { "item": "minecraft:glass_pane" },
+    "W": { "item": "academycraft:imag_silicon_wafer" },
+    "E": { "item": "academycraft:energy_convert_component" },
+    "F": { "item": "academycraft:machine_frame" }
+  },
+  "pattern": [
+    "GGG",
+    " W ",
+    "EFE"
+  ],
+  "result": { "id": "academycraft:solar_gen", "count": 1 }
+}

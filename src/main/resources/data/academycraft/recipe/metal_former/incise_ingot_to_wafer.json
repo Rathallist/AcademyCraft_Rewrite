@@ -1,0 +1,6 @@
+{
+  "type": "academycraft:metal_former",
+  "mode": "INCISE",
+  "ingredient": { "item": "academycraft:imag_silicon_ingot" },
+  "result": { "id": "academycraft:imag_silicon_wafer", "count": 2 }
+}

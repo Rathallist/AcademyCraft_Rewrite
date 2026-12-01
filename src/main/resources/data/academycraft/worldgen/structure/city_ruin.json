@@ -1,0 +1,39 @@
+{
+  "type": "academycraft:city",
+  "biomes": "#academycraft:has_structure/city",
+  "step": "top_layer_modification",
+  "terrain_adaptation": "beard_thin",
+  "kind": "ruin",
+  "radius": 2,
+  "spawn_overrides": {
+    "monster": {
+      "bounding_box": "piece",
+      "spawns": [
+        {
+          "type": "minecraft:zombie",
+          "weight": 100,
+          "minCount": 2,
+          "maxCount": 4
+        },
+        {
+          "type": "minecraft:skeleton",
+          "weight": 80,
+          "minCount": 1,
+          "maxCount": 3
+        },
+        {
+          "type": "minecraft:spider",
+          "weight": 60,
+          "minCount": 1,
+          "maxCount": 2
+        },
+        {
+          "type": "minecraft:creeper",
+          "weight": 40,
+          "minCount": 1,
+          "maxCount": 1
+        }
+      ]
+    }
+  }
+}

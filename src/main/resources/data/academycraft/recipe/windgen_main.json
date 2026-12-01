@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": { "item": "academycraft:machine_frame" },
+    "P": { "item": "academycraft:constraint_plate" },
+    "E": { "item": "academycraft:energy_convert_component" }
+  },
+  "pattern": [
+    " F ",
+    "PEP",
+    " F "
+  ],
+  "result": { "id": "academycraft:windgen_main", "count": 1 }
+}

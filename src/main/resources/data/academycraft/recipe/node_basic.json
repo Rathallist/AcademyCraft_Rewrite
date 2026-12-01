@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": { "item": "academycraft:calc_chip" },
+    "I": { "item": "academycraft:constraint_ingot" },
+    "F": { "item": "academycraft:machine_frame" },
+    "L": { "item": "academycraft:crystal_low" },
+    "R": { "item": "academycraft:reso_crystal" }
+  },
+  "pattern": [
+    " C ",
+    "IFI",
+    "LRL"
+  ],
+  "result": { "id": "academycraft:node_basic", "count": 1 }
+}

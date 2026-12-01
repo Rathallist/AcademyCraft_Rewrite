@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,lit=false": { "model": "academycraft:block/imag_fusor" },
+    "facing=east,lit=false": { "model": "academycraft:block/imag_fusor", "y": 90 },
+    "facing=south,lit=false": { "model": "academycraft:block/imag_fusor", "y": 180 },
+    "facing=west,lit=false": { "model": "academycraft:block/imag_fusor", "y": 270 },
+    "facing=north,lit=true": { "model": "academycraft:block/imag_fusor_lit" },
+    "facing=east,lit=true": { "model": "academycraft:block/imag_fusor_lit", "y": 90 },
+    "facing=south,lit=true": { "model": "academycraft:block/imag_fusor_lit", "y": 180 },
+    "facing=west,lit=true": { "model": "academycraft:block/imag_fusor_lit", "y": 270 }
+  }
+}

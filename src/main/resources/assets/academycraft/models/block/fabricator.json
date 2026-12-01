@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "academycraft:block/fabricator_top",
+    "bottom": "academycraft:block/machine_bottom",
+    "side": "academycraft:block/fabricator_side"
+  }
+}

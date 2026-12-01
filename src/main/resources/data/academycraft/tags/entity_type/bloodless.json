@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "#academycraft:robots",
+    { "id": "#minecraft:skeletons", "required": false },
+    "minecraft:iron_golem",
+    "minecraft:snow_golem",
+    "minecraft:blaze",
+    "minecraft:breeze",
+    "minecraft:shulker",
+    "minecraft:vex",
+    "minecraft:allay",
+    "minecraft:slime",
+    "minecraft:magma_cube",
+    "minecraft:armor_stand"
+  ]
+}

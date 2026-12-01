@@ -1,0 +1,30 @@
+# Gradle / build output
+.gradle/
+build/
+out/
+*.log
+
+# Dev runs (test worlds, logs, configs)
+run/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Read-only clone of the original AcademyCraft (its own git repo, not part of this project)
+reference/
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# Python caches from tools/
+__pycache__/
+*.pyc
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": { "item": "academycraft:reso_crystal" },
+    "S": { "item": "minecraft:redstone" },
+    "F": { "item": "academycraft:machine_frame" },
+    "D": { "item": "academycraft:data_chip" }
+  },
+  "pattern": [
+    " R ",
+    "SFS",
+    "DRD"
+  ],
+  "result": { "id": "academycraft:matrix", "count": 1 }
+}

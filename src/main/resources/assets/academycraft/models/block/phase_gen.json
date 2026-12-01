@@ -1,0 +1,9 @@
+{
+  "loader": "neoforge:obj",
+  "model": "academycraft:models/block/phase_gen.obj",
+  "flip_v": true,
+  "textures": {
+    "main": "academycraft:block/phase_gen_model",
+    "particle": "academycraft:block/phase_gen_model"
+  }
+}

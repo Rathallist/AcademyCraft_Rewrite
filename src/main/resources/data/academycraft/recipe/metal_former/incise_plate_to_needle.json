@@ -1,0 +1,6 @@
+{
+  "type": "academycraft:metal_former",
+  "mode": "INCISE",
+  "ingredient": { "item": "academycraft:reinforced_iron_plate" },
+  "result": { "id": "academycraft:needle", "count": 6 }
+}

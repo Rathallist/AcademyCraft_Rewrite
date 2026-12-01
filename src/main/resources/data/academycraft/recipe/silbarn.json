@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "academycraft:imag_silicon_piece" },
+    { "item": "academycraft:imag_silicon_piece" }
+  ],
+  "result": { "id": "academycraft:silbarn", "count": 1 }
+}

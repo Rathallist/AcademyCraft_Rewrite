@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "conditions": [{ "condition": "minecraft:survives_explosion" }],
+          "name": "academycraft:metal_former"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "academycraft:blocks/metal_former"
+}

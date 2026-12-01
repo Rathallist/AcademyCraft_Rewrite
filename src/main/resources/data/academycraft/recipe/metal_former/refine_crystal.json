@@ -1,0 +1,6 @@
+{
+  "type": "academycraft:metal_former",
+  "mode": "REFINE",
+  "ingredient": { "item": "academycraft:crystal_ore" },
+  "result": { "id": "academycraft:crystal_low", "count": 4 }
+}

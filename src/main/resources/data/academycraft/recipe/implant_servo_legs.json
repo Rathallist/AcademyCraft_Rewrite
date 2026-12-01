@@ -1,0 +1,31 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:implant_servo_legs",
+  "time": 800,
+  "pattern": [
+    "SKS",
+    "SRS",
+    "TPT"
+  ],
+  "key": {
+    "K": {
+      "item": "academycraft:calc_chip"
+    },
+    "P": {
+      "item": "academycraft:crystal_pure"
+    },
+    "R": {
+      "item": "academycraft:robot_core"
+    },
+    "S": {
+      "item": "academycraft:servo_motor"
+    },
+    "T": {
+      "item": "academycraft:constraint_plate"
+    }
+  },
+  "result": {
+    "id": "academycraft:implant_servo_legs",
+    "count": 1
+  }
+}

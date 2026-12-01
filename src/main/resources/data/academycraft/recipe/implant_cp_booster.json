@@ -1,0 +1,28 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:implant_cp_booster",
+  "time": 1200,
+  "pattern": [
+    "KPK",
+    "NRN",
+    "KPK"
+  ],
+  "key": {
+    "K": {
+      "item": "academycraft:calc_chip"
+    },
+    "N": {
+      "item": "academycraft:neural_imprint_chip"
+    },
+    "P": {
+      "item": "academycraft:crystal_pure"
+    },
+    "R": {
+      "item": "academycraft:robot_core"
+    }
+  },
+  "result": {
+    "id": "academycraft:implant_cp_booster",
+    "count": 1
+  }
+}

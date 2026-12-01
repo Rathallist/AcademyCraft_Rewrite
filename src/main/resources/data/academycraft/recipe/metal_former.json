@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": { "item": "minecraft:shears" },
+    "C": { "item": "academycraft:calc_chip" },
+    "F": { "item": "academycraft:machine_frame" },
+    "P": { "item": "academycraft:constraint_plate" },
+    "M": { "item": "academycraft:matter_unit" }
+  },
+  "pattern": [
+    " S ",
+    "CFC",
+    "PMP"
+  ],
+  "result": { "id": "academycraft:metal_former", "count": 1 }
+}

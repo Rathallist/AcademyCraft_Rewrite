@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": { "item": "academycraft:resonance_component" },
+    "D": { "item": "academycraft:data_chip" },
+    "I": { "item": "academycraft:info_component" }
+  },
+  "pattern": [
+    "R",
+    "D",
+    "I"
+  ],
+  "result": { "id": "academycraft:app_freq_transmitter", "count": 1 }
+}

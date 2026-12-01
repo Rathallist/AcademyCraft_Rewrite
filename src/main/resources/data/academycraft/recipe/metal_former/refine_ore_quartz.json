@@ -1,0 +1,6 @@
+{
+  "type": "academycraft:metal_former",
+  "mode": "REFINE",
+  "ingredient": { "tag": "c:ores/quartz" },
+  "result": { "id": "minecraft:quartz", "count": 2 }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": { "item": "academycraft:data_chip" },
+    "G": { "item": "minecraft:glass_pane" },
+    "C": { "item": "academycraft:calc_chip" },
+    "B": { "item": "academycraft:brain_component" },
+    "I": { "item": "academycraft:info_component" },
+    "E": { "item": "academycraft:energy_convert_component" },
+    "P": { "item": "academycraft:constraint_plate" },
+    "L": { "item": "academycraft:crystal_low" }
+  },
+  "pattern": [
+    "DGC",
+    "BIE",
+    "PLP"
+  ],
+  "result": { "id": "academycraft:developer_portable", "count": 1 }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "academycraft:metal_former",
+  "mode": "REFINE",
+  "ingredient": { "item": "academycraft:raw_imag_silicon" },
+  "result": { "id": "academycraft:imag_silicon_ingot", "count": 4 }
+}

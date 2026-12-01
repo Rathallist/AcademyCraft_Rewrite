@@ -1,0 +1,129 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "base": {
+    "parent": "builtin/entity",
+    "display": {
+      "thirdperson_righthand": {
+        "rotation": [
+          0,
+          88,
+          0
+        ],
+        "translation": [
+          -4,
+          0.5,
+          5.75
+        ],
+        "scale": [
+          0.85,
+          0.85,
+          0.85
+        ]
+      },
+      "thirdperson_lefthand": {
+        "rotation": [
+          0,
+          -88,
+          0
+        ],
+        "translation": [
+          4,
+          1,
+          6.25
+        ],
+        "scale": [
+          0.85,
+          0.85,
+          0.85
+        ]
+      },
+      "firstperson_righthand": {
+        "rotation": [
+          -6,
+          91,
+          27
+        ],
+        "translation": [
+          -2.75,
+          0.5,
+          4.5
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "firstperson_lefthand": {
+        "rotation": [
+          -6,
+          -91,
+          -27
+        ],
+        "translation": [
+          2.75,
+          0.5,
+          4.5
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "ground": {
+        "translation": [
+          -4,
+          2,
+          0
+        ],
+        "scale": [
+          0.6,
+          0.6,
+          0.6
+        ]
+      },
+      "fixed": {
+        "rotation": [
+          0,
+          0,
+          37
+        ],
+        "translation": [
+          -6,
+          -2,
+          -10.75
+        ],
+        "scale": [
+          0.8,
+          0.8,
+          0.8
+        ]
+      },
+      "head": {
+        "translation": [
+          0,
+          10,
+          0
+        ],
+        "scale": [
+          0.6,
+          0.6,
+          0.6
+        ]
+      }
+    },
+    "textures": {
+      "particle": "academycraft:item/pistol"
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "academycraft:item/pistol"
+      }
+    }
+  }
+}

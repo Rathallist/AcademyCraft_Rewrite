@@ -1,0 +1,28 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:vector_choker",
+  "time": 1200,
+  "pattern": [
+    "LCL",
+    "L L",
+    "RPR"
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "C": {
+      "item": "academycraft:resonance_component"
+    },
+    "R": {
+      "item": "academycraft:reinforced_iron_plate"
+    },
+    "P": {
+      "item": "academycraft:neural_imprint_chip"
+    }
+  },
+  "result": {
+    "id": "academycraft:vector_choker",
+    "count": 1
+  }
+}

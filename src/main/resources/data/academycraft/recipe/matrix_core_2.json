@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": { "item": "academycraft:reso_crystal" },
+    "N": { "item": "academycraft:crystal_normal" },
+    "M": { "item": "academycraft:matrix_core" }
+  },
+  "pattern": [
+    "R",
+    "N",
+    "M"
+  ],
+  "result": { "id": "academycraft:matrix_core_2", "count": 1 }
+}

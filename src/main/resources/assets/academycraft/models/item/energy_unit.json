@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": { "layer0": "academycraft:item/energy_unit" },
+  "overrides": [
+    { "predicate": { "custom_model_data": 1 }, "model": "academycraft:item/energy_unit_half" },
+    { "predicate": { "custom_model_data": 2 }, "model": "academycraft:item/energy_unit_full" }
+  ]
+}

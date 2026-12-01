@@ -1,0 +1,28 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:implant_adrenal_gland",
+  "time": 1000,
+  "pattern": [
+    "BxB",
+    "NaN",
+    "BxB"
+  ],
+  "key": {
+    "B": {
+      "item": "academycraft:bio_culture_cell"
+    },
+    "N": {
+      "item": "academycraft:neural_imprint_chip"
+    },
+    "a": {
+      "item": "minecraft:golden_apple"
+    },
+    "x": {
+      "item": "minecraft:blaze_powder"
+    }
+  },
+  "result": {
+    "id": "academycraft:implant_adrenal_gland",
+    "count": 1
+  }
+}

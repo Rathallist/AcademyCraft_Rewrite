@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "P  ",
+    "PPP",
+    "N N"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:birch_slab"
+    },
+    "N": {
+      "item": "minecraft:iron_nugget"
+    }
+  },
+  "result": {
+    "id": "academycraft:school_chair",
+    "count": 2
+  }
+}

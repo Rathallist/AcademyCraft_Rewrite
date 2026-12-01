@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": {
+      "item": "academycraft:reinforced_iron_plate"
+    },
+    "T": {
+      "item": "minecraft:crafting_table"
+    },
+    "C": {
+      "item": "academycraft:calc_chip"
+    },
+    "F": {
+      "item": "academycraft:machine_frame"
+    }
+  },
+  "pattern": [
+    "RTR",
+    "CFC",
+    "RRR"
+  ],
+  "result": {
+    "id": "academycraft:fabricator",
+    "count": 1
+  }
+}

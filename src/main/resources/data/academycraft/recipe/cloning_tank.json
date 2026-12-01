@@ -1,0 +1,31 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:cloning_tank",
+  "time": 1200,
+  "pattern": [
+    "RGR",
+    "BFB",
+    "RNR"
+  ],
+  "key": {
+    "R": {
+      "item": "academycraft:reinforced_iron_plate"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "B": {
+      "item": "academycraft:bio_culture_cell"
+    },
+    "F": {
+      "item": "academycraft:machine_frame"
+    },
+    "N": {
+      "item": "academycraft:neural_imprint_chip"
+    }
+  },
+  "result": {
+    "id": "academycraft:cloning_tank",
+    "count": 1
+  }
+}

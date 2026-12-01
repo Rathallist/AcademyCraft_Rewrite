@@ -1,0 +1,6 @@
+{
+  "type": "academycraft:metal_former",
+  "mode": "REFINE",
+  "ingredient": { "tag": "c:raw_materials/iron" },
+  "result": { "id": "minecraft:iron_ingot", "count": 2 }
+}

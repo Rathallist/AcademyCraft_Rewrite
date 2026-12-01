@@ -1,0 +1,9 @@
+{
+  "loader": "neoforge:obj",
+  "model": "academycraft:models/block/ability_developer.obj",
+  "flip_v": true,
+  "textures": {
+    "main": "academycraft:block/ability_developer_model",
+    "particle": "academycraft:block/ability_developer_model"
+  }
+}

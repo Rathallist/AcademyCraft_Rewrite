@@ -1,0 +1,6 @@
+{
+  "type": "academycraft:imag_fusor",
+  "ingredient": { "item": "academycraft:crystal_normal" },
+  "liquidAmount": 8000,
+  "result": { "id": "academycraft:crystal_pure", "count": 1 }
+}

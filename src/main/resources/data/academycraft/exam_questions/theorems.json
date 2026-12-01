@@ -1,0 +1,53 @@
+{
+  "questions": [
+    { "topic": "theorem", "difficulty": 1, "question": "In a right triangle with legs a and b and hypotenuse c, which relation holds (Pythagorean theorem)?", "answers": ["a² + b² = c²", "a + b = c", "a² − b² = c²", "2ab = c²"] },
+    { "topic": "geometry", "difficulty": 1, "question": "What is the sum of the interior angles of a triangle?", "answers": ["180°", "90°", "360°", "270°"] },
+    { "topic": "math", "difficulty": 1, "question": "What is a prime number?", "answers": ["A whole number above 1 divisible only by 1 and itself", "Any odd number", "Any number divisible by 2", "A number with exactly three divisors"] },
+    { "topic": "math", "difficulty": 1, "question": "Which of these numbers is prime?", "answers": ["29", "27", "21", "33"] },
+    { "topic": "geometry", "difficulty": 1, "question": "How many sides does a hexagon have?", "answers": ["6", "5", "7", "8"] },
+    { "topic": "math", "difficulty": 1, "question": "What is π rounded to two decimal places?", "answers": ["3.14", "3.41", "3.12", "2.72"] },
+    { "topic": "geometry", "difficulty": 1, "question": "The perimeter of a square with side s is:", "answers": ["4s", "s²", "2s", "8s"] },
+
+    { "topic": "theorem", "difficulty": 2, "question": "Thales' theorem: A, B and C lie on a circle and AC is a diameter. The angle ABC is:", "answers": ["A right angle (90°)", "45°", "60°", "180°"] },
+    { "topic": "geometry", "difficulty": 2, "question": "What is the sum of the interior angles of a convex quadrilateral?", "answers": ["360°", "180°", "540°", "720°"] },
+    { "topic": "theorem", "difficulty": 2, "question": "Euclid proved that the prime numbers are:", "answers": ["Infinite in number", "Exactly 1000 in number", "All odd", "Evenly spaced"] },
+    { "topic": "geometry", "difficulty": 2, "question": "The area of a circle of radius r is:", "answers": ["πr²", "2πr", "πr", "2πr²"] },
+    { "topic": "math", "difficulty": 2, "question": "What is the greatest common divisor of 48 and 36?", "answers": ["12", "6", "4", "18"] },
+    { "topic": "math", "difficulty": 2, "question": "Which of these numbers is irrational?", "answers": ["√2", "1/3", "0.25", "√16"] },
+    { "topic": "theorem", "difficulty": 2, "question": "Every whole number above 1 is a product of primes in exactly one way. This is the:", "answers": ["Fundamental theorem of arithmetic", "Pythagorean theorem", "Fundamental theorem of algebra", "Mean value theorem"] },
+
+    { "topic": "theorem", "difficulty": 3, "question": "Fermat's little theorem: p is prime and a is not divisible by p. Then a^(p−1) is congruent, modulo p, to:", "answers": ["1", "0", "a", "p − 1"] },
+    { "topic": "theorem", "difficulty": 3, "question": "Intercept theorem: two rays from one point are cut by two parallel lines. The segments cut on the rays are:", "answers": ["Proportional", "Always equal", "Perpendicular", "Always halved"] },
+    { "topic": "math", "difficulty": 3, "question": "Which formula gives the solutions of ax² + bx + c = 0 (a ≠ 0)?", "answers": ["x = (−b ± √(b² − 4ac)) / 2a", "x = (b ± √(b² + 4ac)) / 2a", "x = −c / b", "x = (−b ± √(b − 4ac)) / a"] },
+    { "topic": "math", "difficulty": 3, "question": "The discriminant b² − 4ac is negative. The equation ax² + bx + c = 0 has:", "answers": ["No real solution", "Exactly one real solution", "Two real solutions", "Infinitely many solutions"] },
+    { "topic": "theorem", "difficulty": 3, "question": "Law of cosines: in a triangle with sides a, b, c and angle C opposite c, c² equals:", "answers": ["a² + b² − 2ab·cos(C)", "a² + b² + 2ab·sin(C)", "a² − b² + cos(C)", "(a + b)²·cos(C)"] },
+    { "topic": "theorem", "difficulty": 3, "question": "Euler's formula for a convex polyhedron with V vertices, E edges and F faces:", "answers": ["V − E + F = 2", "V + E + F = 0", "V − E − F = 1", "V + F = E"] },
+    { "topic": "math", "difficulty": 3, "question": "For any angle x, sin²(x) + cos²(x) equals:", "answers": ["1", "0", "tan(x)", "2·sin(x)·cos(x)"] },
+    { "topic": "math", "difficulty": 3, "question": "What is log₁₀(1000)?", "answers": ["3", "30", "100", "10"] },
+    { "topic": "math", "difficulty": 3, "question": "What is i², where i is the imaginary unit?", "answers": ["−1", "1", "i", "0"] },
+
+    { "topic": "theorem", "difficulty": 4, "question": "Euler's identity links e, i, π, 1 and 0. Which equation is it?", "answers": ["e^(iπ) + 1 = 0", "e^π = i + 1", "iπ + e = 0", "e^(i + π) = 1"] },
+    { "topic": "theorem", "difficulty": 4, "question": "The fundamental theorem of calculus relates:", "answers": ["Differentiation and integration", "Prime numbers and logarithms", "Sine and cosine", "Matrices and vectors"] },
+    { "topic": "math", "difficulty": 4, "question": "What is the derivative of sin(x)?", "answers": ["cos(x)", "−cos(x)", "−sin(x)", "tan(x)"] },
+    { "topic": "math", "difficulty": 4, "question": "What is the derivative of eˣ?", "answers": ["eˣ", "x·e^(x−1)", "ln(x)", "1/x"] },
+    { "topic": "theorem", "difficulty": 4, "question": "Fermat's Last Theorem: aⁿ + bⁿ = cⁿ has no solution in positive whole numbers when n is greater than:", "answers": ["2", "1", "3", "10"] },
+    { "topic": "theorem", "difficulty": 4, "question": "Who completed the proof of Fermat's Last Theorem in 1994?", "answers": ["Andrew Wiles", "Pierre de Fermat", "Leonhard Euler", "Grigori Perelman"] },
+    { "topic": "theorem", "difficulty": 4, "question": "Pigeonhole principle: if n + 1 objects are put into n boxes, then:", "answers": ["At least one box holds two or more objects", "Every box holds exactly one object", "Exactly one box stays empty", "No box holds more than one object"] },
+    { "topic": "theorem", "difficulty": 4, "question": "The intermediate value theorem applies to functions that are:", "answers": ["Continuous on a closed interval", "Discontinuous everywhere", "Defined only on integers", "Periodic"] },
+    { "topic": "math", "difficulty": 4, "question": "For x > 0, an antiderivative of 1/x is:", "answers": ["ln(x)", "−1/x²", "eˣ", "x²/2"] },
+    { "topic": "math", "difficulty": 4, "question": "In how many orders can 5 different books be lined up on a shelf?", "answers": ["120", "25", "60", "720"] },
+
+    { "topic": "theorem", "difficulty": 5, "question": "Gödel's first incompleteness theorem: any consistent formal system able to express arithmetic...", "answers": ["Has true statements it cannot prove", "Can prove every true statement", "Is always inconsistent", "Has only finitely many theorems"] },
+    { "topic": "theorem", "difficulty": 5, "question": "Noether's theorem links each continuous symmetry of a physical system to:", "answers": ["A conserved quantity", "A phase transition", "A singularity", "A prime number"] },
+    { "topic": "theorem", "difficulty": 5, "question": "Which conjecture did Grigori Perelman prove in 2002-2003?", "answers": ["The Poincaré conjecture", "The Riemann hypothesis", "Goldbach's conjecture", "The twin prime conjecture"] },
+    { "topic": "theorem", "difficulty": 5, "question": "The Riemann hypothesis says every non-trivial zero of the zeta function has real part:", "answers": ["1/2", "0", "1", "−1/2"] },
+    { "topic": "theorem", "difficulty": 5, "question": "The Four Color Theorem (1976) is famous for being:", "answers": ["One of the first major proofs relying on a computer", "Proved in ancient Greece", "Disproved by a counterexample", "Proved by Euler"] },
+    { "topic": "theorem", "difficulty": 5, "question": "Cantor's diagonal argument shows that the real numbers are:", "answers": ["Uncountable", "Countable", "Finite", "As many as the integers"] },
+    { "topic": "theorem", "difficulty": 5, "question": "The central limit theorem: the sum of many independent random variables tends towards...", "answers": ["A normal (Gaussian) distribution", "A uniform distribution", "Zero", "An exponential distribution"] },
+    { "topic": "theorem", "difficulty": 5, "question": "Bayes' theorem: P(A|B) equals:", "answers": ["P(B|A)·P(A) / P(B)", "P(A)·P(B)", "P(A) + P(B) − P(A∩B)", "P(B|A) / P(A)"] },
+    { "topic": "math", "difficulty": 5, "question": "What is the Taylor series of eˣ around 0?", "answers": ["Σ xⁿ / n!", "Σ xⁿ", "Σ n·xⁿ", "Σ (−1)ⁿ·xⁿ"] },
+    { "topic": "theorem", "difficulty": 5, "question": "The Banach fixed-point theorem guarantees a unique fixed point for:", "answers": ["A contraction on a complete metric space", "Any continuous function", "Any polynomial", "Any periodic function"] },
+    { "topic": "theorem", "difficulty": 5, "question": "Basel problem: what is the sum of 1 + 1/4 + 1/9 + 1/16 + ... ?", "answers": ["π²/6", "π/4", "2", "e"] },
+    { "topic": "theorem", "difficulty": 5, "question": "Brouwer's fixed-point theorem: every continuous map from a closed disk to itself...", "answers": ["Has at least one fixed point", "Has no fixed point", "Is a rotation", "Is linear"] }
+  ]
+}

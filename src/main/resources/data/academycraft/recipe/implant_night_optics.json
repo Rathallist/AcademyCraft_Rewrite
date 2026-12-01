@@ -1,0 +1,31 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:implant_night_optics",
+  "time": 600,
+  "pattern": [
+    "IRI",
+    "gPg",
+    "IDI"
+  ],
+  "key": {
+    "D": {
+      "item": "academycraft:data_chip"
+    },
+    "I": {
+      "item": "academycraft:reinforced_iron_plate"
+    },
+    "P": {
+      "item": "academycraft:crystal_pure"
+    },
+    "R": {
+      "item": "academycraft:robot_core"
+    },
+    "g": {
+      "item": "minecraft:golden_carrot"
+    }
+  },
+  "result": {
+    "id": "academycraft:implant_night_optics",
+    "count": 1
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "academycraft:metal_former",
+  "mode": "INCISE",
+  "ingredient": { "item": "minecraft:rail" },
+  "result": { "id": "academycraft:needle", "count": 2 }
+}

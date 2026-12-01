@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "C C",
+    "CDC",
+    "CCC"
+  ],
+  "key": {
+    "C": {
+      "item": "academycraft:city_concrete"
+    },
+    "D": {
+      "item": "minecraft:dirt"
+    }
+  },
+  "result": {
+    "id": "academycraft:planter",
+    "count": 2
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "academycraft:metal_former",
+  "mode": "ETCH",
+  "ingredient": { "item": "academycraft:data_chip" },
+  "result": { "id": "academycraft:calc_chip", "count": 1 }
+}

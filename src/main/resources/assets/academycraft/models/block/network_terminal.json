@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "academycraft:block/network_terminal_front",
+    "side": "academycraft:block/network_terminal_side",
+    "top": "academycraft:block/network_terminal_top"
+  }
+}

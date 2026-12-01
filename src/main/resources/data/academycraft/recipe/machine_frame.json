@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": { "item": "academycraft:reinforced_iron_plate" },
+    "R": { "item": "minecraft:redstone" }
+  },
+  "pattern": [
+    " P ",
+    "PRP",
+    " P "
+  ],
+  "result": { "id": "academycraft:machine_frame", "count": 1 }
+}

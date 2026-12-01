@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": { "item": "academycraft:constraint_plate" },
+    "R": { "item": "academycraft:reso_crystal" },
+    "I": { "item": "academycraft:reinforced_iron_plate" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "pattern": [
+    "PRP",
+    "PRP",
+    "IDI"
+  ],
+  "result": { "id": "academycraft:magnetic_coil", "count": 1 }
+}

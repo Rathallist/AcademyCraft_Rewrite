@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": { "item": "academycraft:constraint_ingot" }
+  },
+  "pattern": [
+    "III"
+  ],
+  "result": { "id": "academycraft:constraint_plate", "count": 2 }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "academycraft:city",
+  "biomes": "#academycraft:has_structure/city",
+  "step": "top_layer_modification",
+  "terrain_adaptation": "beard_thin",
+  "kind": "working",
+  "radius": 3,
+  "spawn_overrides": {
+    "monster": {
+      "bounding_box": "full",
+      "spawns": []
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "academycraft:metal_former",
+  "mode": "REFINE",
+  "ingredient": { "tag": "c:ores/coal" },
+  "result": { "id": "minecraft:coal", "count": 2 }
+}

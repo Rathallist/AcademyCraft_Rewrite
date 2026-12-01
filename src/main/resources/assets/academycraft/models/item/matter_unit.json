@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": { "layer0": "academycraft:item/matter_unit" },
+  "overrides": [
+    { "predicate": { "custom_model_data": 1 }, "model": "academycraft:item/matter_unit_phase_liquid" }
+  ]
+}

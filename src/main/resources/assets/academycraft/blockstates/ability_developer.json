@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "academycraft:block/ability_developer"
+    },
+    "facing=west": {
+      "model": "academycraft:block/ability_developer",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "academycraft:block/ability_developer",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "academycraft:block/ability_developer",
+      "y": 270
+    }
+  }
+}

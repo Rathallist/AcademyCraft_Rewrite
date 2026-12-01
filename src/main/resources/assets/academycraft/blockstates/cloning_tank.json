@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "facing=north,lit=false": {
+      "model": "academycraft:block/cloning_tank"
+    },
+    "facing=east,lit=false": {
+      "model": "academycraft:block/cloning_tank"
+    },
+    "facing=south,lit=false": {
+      "model": "academycraft:block/cloning_tank"
+    },
+    "facing=west,lit=false": {
+      "model": "academycraft:block/cloning_tank"
+    },
+    "facing=north,lit=true": {
+      "model": "academycraft:block/cloning_tank"
+    },
+    "facing=east,lit=true": {
+      "model": "academycraft:block/cloning_tank"
+    },
+    "facing=south,lit=true": {
+      "model": "academycraft:block/cloning_tank"
+    },
+    "facing=west,lit=true": {
+      "model": "academycraft:block/cloning_tank"
+    }
+  }
+}

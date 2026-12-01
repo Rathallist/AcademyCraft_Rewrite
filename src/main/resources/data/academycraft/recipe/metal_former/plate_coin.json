@@ -1,0 +1,7 @@
+{
+  "type": "academycraft:metal_former",
+  "mode": "PLATE",
+  "ingredient": { "item": "academycraft:reinforced_iron_plate" },
+  "inputCount": 2,
+  "result": { "id": "academycraft:coin", "count": 3 }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "academycraft:metal_former",
+  "mode": "REFINE",
+  "ingredient": { "item": "academycraft:raw_constraint_metal" },
+  "result": { "id": "academycraft:constraint_ingot", "count": 2 }
+}

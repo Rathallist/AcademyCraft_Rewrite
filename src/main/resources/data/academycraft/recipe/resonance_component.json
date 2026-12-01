@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": { "item": "academycraft:constraint_plate" },
+    "R": { "item": "academycraft:reso_crystal" },
+    "S": { "item": "minecraft:redstone" }
+  },
+  "pattern": [
+    "PRP",
+    " S "
+  ],
+  "result": { "id": "academycraft:resonance_component", "count": 1 }
+}

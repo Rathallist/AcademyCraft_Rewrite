@@ -1,0 +1,28 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:implant_regen_cells",
+  "time": 900,
+  "pattern": [
+    "BmB",
+    "PhP",
+    "BmB"
+  ],
+  "key": {
+    "B": {
+      "item": "academycraft:bio_culture_cell"
+    },
+    "P": {
+      "item": "academycraft:crystal_pure"
+    },
+    "h": {
+      "item": "minecraft:ghast_tear"
+    },
+    "m": {
+      "item": "minecraft:glistering_melon_slice"
+    }
+  },
+  "result": {
+    "id": "academycraft:implant_regen_cells",
+    "count": 1
+  }
+}

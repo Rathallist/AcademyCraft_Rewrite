@@ -1,0 +1,51 @@
+{
+  "questions": [
+    { "topic": "geography", "difficulty": 1, "question": "What is the capital of Japan?", "answers": ["Tokyo", "Kyoto", "Osaka", "Yokohama"] },
+    { "topic": "geography", "difficulty": 1, "question": "What is the capital of France?", "answers": ["Paris", "Lyon", "Marseille", "Brussels"] },
+    { "topic": "geography", "difficulty": 1, "question": "Which is the largest ocean?", "answers": ["Pacific", "Atlantic", "Indian", "Arctic"] },
+    { "topic": "art", "difficulty": 1, "question": "Who painted the Mona Lisa?", "answers": ["Leonardo da Vinci", "Michelangelo", "Raphael", "Vincent van Gogh"] },
+    { "topic": "literature", "difficulty": 1, "question": "Who wrote \"Romeo and Juliet\"?", "answers": ["William Shakespeare", "Charles Dickens", "Victor Hugo", "Molière"] },
+    { "topic": "geography", "difficulty": 1, "question": "What is the longest river in Africa?", "answers": ["The Nile", "The Congo", "The Niger", "The Zambezi"] },
+    { "topic": "academy", "difficulty": 1, "question": "Academy City rates espers from Level 0 up to:", "answers": ["Level 5", "Level 3", "Level 10", "Level 7"] },
+
+    { "topic": "history", "difficulty": 2, "question": "In which year did World War II end?", "answers": ["1945", "1918", "1939", "1950"] },
+    { "topic": "history", "difficulty": 2, "question": "Who was the first person to walk on the Moon?", "answers": ["Neil Armstrong", "Yuri Gagarin", "Buzz Aldrin", "John Glenn"] },
+    { "topic": "music", "difficulty": 2, "question": "Who composed the \"Moonlight\" Sonata?", "answers": ["Ludwig van Beethoven", "Wolfgang Amadeus Mozart", "Frédéric Chopin", "Johann Sebastian Bach"] },
+    { "topic": "history", "difficulty": 2, "question": "Which empire built the Colosseum?", "answers": ["The Roman Empire", "The Ottoman Empire", "The Persian Empire", "The Mongol Empire"] },
+    { "topic": "geography", "difficulty": 2, "question": "On which Japanese island is Mount Fuji?", "answers": ["Honshu", "Hokkaido", "Kyushu", "Shikoku"] },
+    { "topic": "literature", "difficulty": 2, "question": "Who wrote \"Les Misérables\"?", "answers": ["Victor Hugo", "Émile Zola", "Alexandre Dumas", "Gustave Flaubert"] },
+    { "topic": "history", "difficulty": 2, "question": "In which year did the French Revolution begin?", "answers": ["1789", "1815", "1648", "1871"] },
+    { "topic": "culture", "difficulty": 2, "question": "Which language has the most native speakers?", "answers": ["Mandarin Chinese", "English", "Spanish", "Hindi"] },
+    { "topic": "biology", "difficulty": 2, "question": "Who proposed the theory of evolution by natural selection in 1859?", "answers": ["Charles Darwin", "Gregor Mendel", "Louis Pasteur", "Jean-Baptiste Lamarck"] },
+    { "topic": "academy", "difficulty": 2, "question": "How many Level 5 espers does Academy City have?", "answers": ["7", "5", "3", "10"] },
+
+    { "topic": "history", "difficulty": 3, "question": "Which ancient Greek mathematician wrote the \"Elements\"?", "answers": ["Euclid", "Archimedes", "Pythagoras", "Thales"] },
+    { "topic": "history", "difficulty": 3, "question": "In which year did Japan's Meiji Restoration begin?", "answers": ["1868", "1603", "1945", "1912"] },
+    { "topic": "philosophy", "difficulty": 3, "question": "Who wrote \"I think, therefore I am\"?", "answers": ["René Descartes", "Immanuel Kant", "Plato", "Jean-Paul Sartre"] },
+    { "topic": "literature", "difficulty": 3, "question": "Who wrote \"The Tale of Genji\", often called the first novel?", "answers": ["Murasaki Shikibu", "Sei Shōnagon", "Matsuo Bashō", "Natsume Sōseki"] },
+    { "topic": "history", "difficulty": 3, "question": "In which year did the Berlin Wall fall?", "answers": ["1989", "1961", "1991", "1975"] },
+    { "topic": "art", "difficulty": 3, "question": "Who painted \"The Starry Night\"?", "answers": ["Vincent van Gogh", "Claude Monet", "Pablo Picasso", "Paul Cézanne"] },
+    { "topic": "astronomy", "difficulty": 3, "question": "Who put the Sun at the center of the universe in \"De revolutionibus\" (1543)?", "answers": ["Nicolaus Copernicus", "Galileo Galilei", "Tycho Brahe", "Ptolemy"] },
+    { "topic": "philosophy", "difficulty": 3, "question": "Which philosopher told the \"Allegory of the Cave\"?", "answers": ["Plato", "Aristotle", "Confucius", "Seneca"] },
+    { "topic": "academy", "difficulty": 3, "question": "An esper's \"Personal Reality\" is:", "answers": ["Their own warped view of reality that powers their ability", "A virtual reality game", "A school entrance exam", "A device that jams abilities"] },
+
+    { "topic": "history", "difficulty": 4, "question": "Who built the Pascaline, an early mechanical calculator?", "answers": ["Blaise Pascal", "Charles Babbage", "Gottfried Leibniz", "Alan Turing"] },
+    { "topic": "history", "difficulty": 4, "question": "Who wrote what is considered the first computer program, for Babbage's Analytical Engine?", "answers": ["Ada Lovelace", "Grace Hopper", "Marie Curie", "Hedy Lamarr"] },
+    { "topic": "history", "difficulty": 4, "question": "Alan Turing's 1936 paper introduced:", "answers": ["An abstract computing machine", "The transistor", "The World Wide Web", "Information theory"] },
+    { "topic": "history", "difficulty": 4, "question": "Which treaty ended World War I between the Allies and Germany?", "answers": ["The Treaty of Versailles", "The Peace of Westphalia", "The Treaty of Tordesillas", "The Treaty of Utrecht"] },
+    { "topic": "history", "difficulty": 4, "question": "The Cartesian coordinate system is named after:", "answers": ["René Descartes", "Isaac Newton", "Leonhard Euler", "Blaise Pascal"] },
+    { "topic": "history", "difficulty": 4, "question": "Who discovered penicillin in 1928?", "answers": ["Alexander Fleming", "Louis Pasteur", "Robert Koch", "Edward Jenner"] },
+    { "topic": "literature", "difficulty": 4, "question": "Which novel begins with \"Call me Ishmael\"?", "answers": ["Moby-Dick", "Treasure Island", "The Odyssey", "Robinson Crusoe"] },
+    { "topic": "history", "difficulty": 4, "question": "Brahmagupta (7th century) gave rules for computing with zero. Which civilization was he from?", "answers": ["Indian", "Roman", "Egyptian", "Greek"] },
+    { "topic": "history", "difficulty": 4, "question": "The Manhattan Project produced:", "answers": ["The first nuclear weapons", "The first computer", "The first satellite", "The transistor"] },
+
+    { "topic": "philosophy", "difficulty": 5, "question": "Who wrote the \"Critique of Pure Reason\" (1781)?", "answers": ["Immanuel Kant", "Georg Hegel", "Friedrich Nietzsche", "David Hume"] },
+    { "topic": "history", "difficulty": 5, "question": "Claude Shannon's 1948 paper founded which field?", "answers": ["Information theory", "Game theory", "Chaos theory", "Set theory"] },
+    { "topic": "history", "difficulty": 5, "question": "Who solved the Seven Bridges of Königsberg problem, founding graph theory?", "answers": ["Leonhard Euler", "Carl Friedrich Gauss", "Bernhard Riemann", "Joseph-Louis Lagrange"] },
+    { "topic": "history", "difficulty": 5, "question": "Which mathematician died in a duel at 20, leaving a theory of when polynomial equations can be solved?", "answers": ["Évariste Galois", "Niels Henrik Abel", "Srinivasa Ramanujan", "Augustin-Louis Cauchy"] },
+    { "topic": "history", "difficulty": 5, "question": "Von Neumann and Morgenstern's 1944 book founded:", "answers": ["Game theory", "Quantum field theory", "Cybernetics", "Topology"] },
+    { "topic": "history", "difficulty": 5, "question": "In which city did David Hilbert present his famous list of unsolved problems in 1900?", "answers": ["Paris", "Berlin", "Göttingen", "Vienna"] },
+    { "topic": "history", "difficulty": 5, "question": "At Cambridge, Srinivasa Ramanujan worked mainly with:", "answers": ["G. H. Hardy", "Bertrand Russell", "Alan Turing", "Paul Dirac"] },
+    { "topic": "academy", "difficulty": 5, "question": "The AIM diffusion field that every esper gives off stands for:", "answers": ["An Involuntary Movement", "Ability Induction Matrix", "Applied Imaginary Mechanics", "Artificial Intelligence Module"] }
+  ]
+}

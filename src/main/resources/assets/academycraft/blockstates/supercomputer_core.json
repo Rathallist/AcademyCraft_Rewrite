@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,online=false": {
+      "model": "academycraft:block/supercomputer_core"
+    },
+    "facing=north,online=true": {
+      "model": "academycraft:block/supercomputer_core_on"
+    },
+    "facing=east,online=false": {
+      "model": "academycraft:block/supercomputer_core",
+      "y": 90
+    },
+    "facing=east,online=true": {
+      "model": "academycraft:block/supercomputer_core_on",
+      "y": 90
+    },
+    "facing=south,online=false": {
+      "model": "academycraft:block/supercomputer_core",
+      "y": 180
+    },
+    "facing=south,online=true": {
+      "model": "academycraft:block/supercomputer_core_on",
+      "y": 180
+    },
+    "facing=west,online=false": {
+      "model": "academycraft:block/supercomputer_core",
+      "y": 270
+    },
+    "facing=west,online=true": {
+      "model": "academycraft:block/supercomputer_core_on",
+      "y": 270
+    }
+  }
+}

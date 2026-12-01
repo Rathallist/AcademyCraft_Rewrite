@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "academycraft:electric",
+    "academycraft:magnetic",
+    "academycraft:mental",
+    "academycraft:overexertion",
+    "academycraft:blood_flow",
+    "academycraft:teleport",
+    "academycraft:space_fold"
+  ]
+}

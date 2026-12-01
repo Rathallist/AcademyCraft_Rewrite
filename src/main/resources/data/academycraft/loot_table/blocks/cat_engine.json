@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "conditions": [{ "condition": "minecraft:survives_explosion" }],
+          "name": "academycraft:cat_engine"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "academycraft:blocks/cat_engine"
+}

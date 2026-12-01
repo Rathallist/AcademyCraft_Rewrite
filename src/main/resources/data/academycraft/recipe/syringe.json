@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "N": {
+      "item": "academycraft:needle"
+    }
+  },
+  "pattern": [
+    " G ",
+    " G ",
+    " N "
+  ],
+  "result": {
+    "id": "academycraft:syringe",
+    "count": 4
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "open=false": {
+      "model": "academycraft:block/security_gate"
+    },
+    "open=true": {
+      "model": "academycraft:block/security_gate"
+    }
+  }
+}

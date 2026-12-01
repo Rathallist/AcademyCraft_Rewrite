@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "academycraft:block/metal_former" },
+    "facing=east": { "model": "academycraft:block/metal_former", "y": 90 },
+    "facing=south": { "model": "academycraft:block/metal_former", "y": 180 },
+    "facing=west": { "model": "academycraft:block/metal_former", "y": 270 }
+  }
+}

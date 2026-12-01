@@ -1,0 +1,28 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:implant_grip_servos",
+  "time": 800,
+  "pattern": [
+    "SKS",
+    "CRC",
+    "SKS"
+  ],
+  "key": {
+    "C": {
+      "item": "academycraft:circuit_board"
+    },
+    "K": {
+      "item": "academycraft:calc_chip"
+    },
+    "R": {
+      "item": "academycraft:robot_core"
+    },
+    "S": {
+      "item": "academycraft:servo_motor"
+    }
+  },
+  "result": {
+    "id": "academycraft:implant_grip_servos",
+    "count": 1
+  }
+}

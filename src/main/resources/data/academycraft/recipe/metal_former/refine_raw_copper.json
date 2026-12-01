@@ -1,0 +1,6 @@
+{
+  "type": "academycraft:metal_former",
+  "mode": "REFINE",
+  "ingredient": { "tag": "c:raw_materials/copper" },
+  "result": { "id": "minecraft:copper_ingot", "count": 2 }
+}

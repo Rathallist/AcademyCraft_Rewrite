@@ -1,0 +1,31 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:shotgun",
+  "time": 900,
+  "pattern": [
+    "III",
+    "WCS",
+    "W P"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "W": {
+      "item": "minecraft:oak_planks"
+    },
+    "C": {
+      "item": "academycraft:circuit_board"
+    },
+    "S": {
+      "item": "academycraft:servo_motor"
+    },
+    "P": {
+      "item": "academycraft:reinforced_iron_plate"
+    }
+  },
+  "result": {
+    "id": "academycraft:shotgun",
+    "count": 1
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:implant_toxin_filter",
+  "time": 800,
+  "pattern": [
+    "BfB",
+    "CPC",
+    "BfB"
+  ],
+  "key": {
+    "B": {
+      "item": "academycraft:bio_culture_cell"
+    },
+    "C": {
+      "item": "academycraft:circuit_board"
+    },
+    "P": {
+      "item": "academycraft:crystal_pure"
+    },
+    "f": {
+      "item": "minecraft:fermented_spider_eye"
+    }
+  },
+  "result": {
+    "id": "academycraft:implant_toxin_filter",
+    "count": 1
+  }
+}

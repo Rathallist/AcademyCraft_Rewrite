@@ -1,0 +1,6 @@
+{
+  "type": "academycraft:metal_former",
+  "mode": "ETCH",
+  "ingredient": { "item": "minecraft:music_disc_ward" },
+  "result": { "id": "academycraft:media_disc_ward", "count": 1 }
+}

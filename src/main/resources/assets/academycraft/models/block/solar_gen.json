@@ -1,0 +1,9 @@
+{
+  "loader": "neoforge:obj",
+  "model": "academycraft:models/block/solar_gen.obj",
+  "flip_v": true,
+  "textures": {
+    "main": "academycraft:block/solar_gen_model",
+    "particle": "academycraft:block/solar_gen_model"
+  }
+}

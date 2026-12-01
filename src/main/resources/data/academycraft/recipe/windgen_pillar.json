@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": { "item": "minecraft:iron_bars" },
+    "R": { "item": "minecraft:redstone" }
+  },
+  "pattern": [
+    "B",
+    "R",
+    "B"
+  ],
+  "result": { "id": "academycraft:windgen_pillar", "count": 1 }
+}

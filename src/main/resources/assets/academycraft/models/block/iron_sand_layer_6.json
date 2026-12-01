@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:block/snow_height12",
+  "textures": { "particle": "academycraft:block/iron_sand_layer", "texture": "academycraft:block/iron_sand_layer" }
+}

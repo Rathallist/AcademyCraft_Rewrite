@@ -1,0 +1,31 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:cooling_unit",
+  "time": 400,
+  "pattern": [
+    "RIR",
+    "SFS",
+    "RWR"
+  ],
+  "key": {
+    "R": {
+      "item": "academycraft:reinforced_iron_plate"
+    },
+    "I": {
+      "item": "minecraft:packed_ice"
+    },
+    "S": {
+      "item": "academycraft:servo_motor"
+    },
+    "F": {
+      "item": "academycraft:machine_frame"
+    },
+    "W": {
+      "item": "minecraft:water_bucket"
+    }
+  },
+  "result": {
+    "id": "academycraft:cooling_unit",
+    "count": 1
+  }
+}

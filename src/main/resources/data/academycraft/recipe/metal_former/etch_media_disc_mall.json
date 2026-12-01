@@ -1,0 +1,6 @@
+{
+  "type": "academycraft:metal_former",
+  "mode": "ETCH",
+  "ingredient": { "item": "minecraft:music_disc_mall" },
+  "result": { "id": "academycraft:media_disc_mall", "count": 1 }
+}

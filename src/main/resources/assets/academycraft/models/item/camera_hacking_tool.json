@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "academycraft:item/camera_hacking_tool"
+  }
+}

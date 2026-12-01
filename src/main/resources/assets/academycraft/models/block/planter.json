@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "academycraft:block/planter_side",
+    "bottom": "academycraft:block/planter_side",
+    "top": "academycraft:block/planter_top"
+  }
+}

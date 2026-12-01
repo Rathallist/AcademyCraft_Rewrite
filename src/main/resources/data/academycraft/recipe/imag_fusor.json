@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": { "item": "academycraft:constraint_plate" },
+    "L": { "item": "academycraft:crystal_low" },
+    "C": { "item": "academycraft:calc_chip" },
+    "F": { "item": "academycraft:machine_frame" },
+    "M": { "item": "academycraft:matter_unit" }
+  },
+  "pattern": [
+    "PLP",
+    "CFC",
+    "PMP"
+  ],
+  "result": { "id": "academycraft:imag_fusor", "count": 1 }
+}

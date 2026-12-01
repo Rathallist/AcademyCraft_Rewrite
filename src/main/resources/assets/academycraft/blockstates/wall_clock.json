@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "academycraft:block/wall_clock"
+    },
+    "facing=south": {
+      "model": "academycraft:block/wall_clock"
+    },
+    "facing=east": {
+      "model": "academycraft:block/wall_clock"
+    },
+    "facing=west": {
+      "model": "academycraft:block/wall_clock"
+    }
+  }
+}

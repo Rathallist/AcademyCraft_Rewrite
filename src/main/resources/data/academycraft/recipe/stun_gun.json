@@ -1,0 +1,31 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:stun_gun",
+  "time": 700,
+  "pattern": [
+    "GEG",
+    "CRC",
+    " P "
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:yellow_concrete"
+    },
+    "E": {
+      "item": "academycraft:energy_unit"
+    },
+    "C": {
+      "item": "academycraft:circuit_board"
+    },
+    "R": {
+      "item": "academycraft:reso_crystal"
+    },
+    "P": {
+      "item": "academycraft:reinforced_iron_plate"
+    }
+  },
+  "result": {
+    "id": "academycraft:stun_gun",
+    "count": 1
+  }
+}

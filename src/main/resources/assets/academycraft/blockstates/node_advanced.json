@@ -1,0 +1,14 @@
+{
+  "variants": {
+    "connected=false,energy=0": { "model": "academycraft:block/node_advanced_c0_e0" },
+    "connected=false,energy=1": { "model": "academycraft:block/node_advanced_c0_e1" },
+    "connected=false,energy=2": { "model": "academycraft:block/node_advanced_c0_e2" },
+    "connected=false,energy=3": { "model": "academycraft:block/node_advanced_c0_e3" },
+    "connected=false,energy=4": { "model": "academycraft:block/node_advanced_c0_e4" },
+    "connected=true,energy=0": { "model": "academycraft:block/node_advanced_c1_e0" },
+    "connected=true,energy=1": { "model": "academycraft:block/node_advanced_c1_e1" },
+    "connected=true,energy=2": { "model": "academycraft:block/node_advanced_c1_e2" },
+    "connected=true,energy=3": { "model": "academycraft:block/node_advanced_c1_e3" },
+    "connected=true,energy=4": { "model": "academycraft:block/node_advanced_c1_e4" }
+  }
+}

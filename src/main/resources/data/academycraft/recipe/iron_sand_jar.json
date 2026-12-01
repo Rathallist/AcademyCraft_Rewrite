@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "academycraft:iron_powder" },
+    { "item": "academycraft:iron_powder" },
+    { "item": "academycraft:iron_powder" },
+    { "item": "academycraft:iron_powder" },
+    { "item": "minecraft:glass_bottle" }
+  ],
+  "result": { "id": "academycraft:iron_sand_jar", "count": 1 }
+}

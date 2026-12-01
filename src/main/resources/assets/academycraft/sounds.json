@@ -1,0 +1,236 @@
+{
+  "entity.flipcoin": {
+    "category": "player",
+    "sounds": [
+      "academycraft:entity/flipcoin"
+    ]
+  },
+  "em.arc_weak": {
+    "category": "master",
+    "sounds": [
+      "academycraft:em/arc_weak"
+    ]
+  },
+  "em.arc_strong": {
+    "category": "master",
+    "sounds": [
+      "academycraft:em/arc_strong"
+    ]
+  },
+  "em.charge_loop": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "academycraft:em/charge_loop",
+        "stream": true
+      }
+    ]
+  },
+  "em.intensify_loop": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "academycraft:em/intensify_loop",
+        "stream": true
+      }
+    ]
+  },
+  "em.lf_loop": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "academycraft:em/lf_loop",
+        "stream": true
+      }
+    ]
+  },
+  "em.railgun": {
+    "category": "player",
+    "sounds": [
+      "academycraft:em/railgun"
+    ]
+  },
+  "machine.imag_fusor_work": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "academycraft:machine/imag_fusor_work",
+        "stream": true
+      }
+    ]
+  },
+  "media.only_my_railgun": {
+    "category": "music",
+    "sounds": [
+      "academycraft:media/only_my_railgun"
+    ]
+  },
+  "media.level5_judgelight": {
+    "category": "music",
+    "sounds": [
+      "academycraft:media/level5_judgelight"
+    ]
+  },
+  "media.sisters_noise": {
+    "category": "music",
+    "sounds": [
+      "academycraft:media/sisters_noise"
+    ]
+  },
+  "gun.rifle_shot": {
+    "category": "player",
+    "subtitle": "subtitle.academycraft.rifle_shot",
+    "sounds": [
+      {
+        "name": "academycraft:gun/rifle_shot_1",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "academycraft:gun/rifle_shot_2",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "academycraft:gun/rifle_shot_3",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "vecmanip.storm_wing": {
+    "category": "player",
+    "sounds": [
+      "academycraft:vecmanip/storm_wing"
+    ]
+  },
+  "vecmanip.vec_reflection": {
+    "category": "player",
+    "sounds": [
+      "academycraft:vecmanip/vec_reflection"
+    ]
+  },
+  "vecmanip.groundshock": {
+    "category": "player",
+    "sounds": [
+      "academycraft:vecmanip/groundshock"
+    ]
+  },
+  "vecmanip.vec_deviation": {
+    "category": "player",
+    "sounds": [
+      "academycraft:vecmanip/vec_deviation"
+    ]
+  },
+  "vecmanip.vec_accel": {
+    "category": "player",
+    "sounds": [
+      "academycraft:vecmanip/vec_accel"
+    ]
+  },
+  "vecmanip.plasma_cannon": {
+    "category": "player",
+    "sounds": [
+      "academycraft:vecmanip/plasma_cannon"
+    ]
+  },
+  "vecmanip.plasma_cannon_t": {
+    "category": "player",
+    "sounds": [
+      "academycraft:vecmanip/plasma_cannon_t"
+    ]
+  },
+  "vecmanip.kinetic_impact": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "academycraft:vecmanip/kinetic_impact",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "md.ballshoot": {
+    "category": "player",
+    "sounds": [
+      "academycraft:md/ballshoot"
+    ]
+  },
+  "md.md_charge": {
+    "category": "player",
+    "sounds": [
+      "academycraft:md/md_charge"
+    ]
+  },
+  "md.meltdowner": {
+    "category": "player",
+    "sounds": [
+      "academycraft:md/meltdowner"
+    ]
+  },
+  "md.ray_small": {
+    "category": "player",
+    "sounds": [
+      "academycraft:md/ray_small"
+    ]
+  },
+  "md.shield_loop": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "academycraft:md/shield_loop",
+        "stream": true
+      }
+    ]
+  },
+  "md.shield_startup": {
+    "category": "player",
+    "sounds": [
+      "academycraft:md/shield_startup"
+    ]
+  },
+  "md.simple_charge": {
+    "category": "player",
+    "sounds": [
+      "academycraft:md/simple_charge"
+    ]
+  },
+  "entity.silbarn_heavy": {
+    "category": "neutral",
+    "sounds": [
+      "academycraft:entity/silbarn_heavy"
+    ]
+  },
+  "entity.silbarn_light": {
+    "category": "neutral",
+    "sounds": [
+      "academycraft:entity/silbarn_light"
+    ]
+  },
+  "tp.tp": {
+    "category": "player",
+    "sounds": [
+      "academycraft:tp/tp"
+    ]
+  },
+  "tp.tp_pre": {
+    "category": "player",
+    "sounds": [
+      "academycraft:tp/tp_pre"
+    ]
+  },
+  "tp.guts": {
+    "category": "player",
+    "sounds": [
+      "academycraft:tp/guts"
+    ]
+  },
+  "tp.tp_shift": {
+    "category": "player",
+    "sounds": [
+      "academycraft:tp/tp_shift"
+    ]
+  },
+  "tp.tp_flashing": {
+    "category": "player",
+    "sounds": [
+      "academycraft:tp/tp_flashing"
+    ]
+  }
+}

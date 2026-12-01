@@ -1,0 +1,69 @@
+package org.academycraft.academycraft.block;
+
+import com.mojang.serialization.MapCodec;
+import net.minecraft.core.BlockPos;
+import net.minecraft.world.InteractionResult;
+import net.minecraft.world.MenuProvider;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.BaseEntityBlock;
+import net.minecraft.world.level.block.RenderShape;
+import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.entity.BlockEntityTicker;
+import net.minecraft.world.level.block.entity.BlockEntityType;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.phys.BlockHitResult;
+import org.academycraft.academycraft.block.entity.FabricatorBlockEntity;
+import org.academycraft.academycraft.block.entity.ModBlockEntities;
+
+/**
+ * The Fabricator machine (see {@link FabricatorBlockEntity}): pick a learned schematic, press
+ * Manufacture; ingredients come from its storage and your inventory, energy from a Node or battery.
+ */
+public class FabricatorBlock extends BaseEntityBlock {
+
+    public static final MapCodec<FabricatorBlock> CODEC = simpleCodec(FabricatorBlock::new);
+
+    public FabricatorBlock(Properties properties) {
+        super(properties);
+    }
+
+    @Override
+    protected MapCodec<? extends BaseEntityBlock> codec() {
+        return CODEC;
+    }
+
+    @Override
+    public RenderShape getRenderShape(BlockState state) {
+        return RenderShape.MODEL;
+    }
+
+    @Override
+    public BlockEntity newBlockEntity(BlockPos pos, BlockState state) {
+        return new FabricatorBlockEntity(pos, state);
+    }
+
+    @Override
+    public <T extends BlockEntity> BlockEntityTicker<T> getTicker(Level level, BlockState state, BlockEntityType<T> type) {
+        return level.isClientSide ? null : createTickerHelper(type, ModBlockEntities.FABRICATOR.get(), FabricatorBlockEntity::tick);
+    }
+
+    @Override
+    protected void onRemove(BlockState state, Level level, BlockPos pos, BlockState newState, boolean movedByPiston) {
+        if (!state.is(newState.getBlock()) && level.getBlockEntity(pos) instanceof FabricatorBlockEntity fab) {
+            BlockEntityDrops.dropContents(level, pos, fab.getInventory());
+        }
+        super.onRemove(state, level, pos, newState, movedByPiston);
+    }
+
+    @Override
+    protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hitResult) {
+        if (level.isClientSide) {
+            return InteractionResult.SUCCESS;
+        }
+        if (level.getBlockEntity(pos) instanceof FabricatorBlockEntity fab) {
+            player.openMenu((MenuProvider) fab, pos);
+        }
+        return InteractionResult.CONSUME;
+    }
+}

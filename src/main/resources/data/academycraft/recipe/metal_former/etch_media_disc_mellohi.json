@@ -1,0 +1,6 @@
+{
+  "type": "academycraft:metal_former",
+  "mode": "ETCH",
+  "ingredient": { "item": "minecraft:music_disc_mellohi" },
+  "result": { "id": "academycraft:media_disc_mellohi", "count": 1 }
+}

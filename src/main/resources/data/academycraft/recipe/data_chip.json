@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": { "item": "minecraft:redstone" },
+    "P": { "item": "academycraft:reinforced_iron_plate" }
+  },
+  "pattern": [
+    "RRR",
+    " P "
+  ],
+  "result": { "id": "academycraft:data_chip", "count": 1 }
+}

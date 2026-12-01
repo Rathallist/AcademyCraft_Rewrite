@@ -1,0 +1,483 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 4,
+        "max": 8
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:crystal_normal",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:crystal_low",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:circuit_board",
+          "weight": 8,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:servo_motor",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:calc_chip",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:data_chip",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:robot_core",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:matrix_core",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:imag_silicon_wafer",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:reinforced_iron_plate",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_ingot",
+          "weight": 8,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 5
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:energy_unit",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.3
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:schematic",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "academycraft:schematic": "academycraft:bio_culture_cell"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:schematic",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "academycraft:schematic": "academycraft:neural_imprint_chip"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:schematic",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "academycraft:schematic": "academycraft:cloning_tank"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:schematic",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "academycraft:schematic": "academycraft:cloning_tank_advanced"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.08
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:schematic",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "academycraft:schematic": "academycraft:implant_cp_booster"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:schematic",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "academycraft:schematic": "academycraft:implant_calc_coprocessor"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:schematic",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "academycraft:schematic": "academycraft:implant_night_optics"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:schematic",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "academycraft:schematic": "academycraft:implant_threat_scanner"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:schematic",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "academycraft:schematic": "academycraft:implant_reinforced_skeleton"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:schematic",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "academycraft:schematic": "academycraft:implant_neural_accelerator"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:schematic",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "academycraft:schematic": "academycraft:implant_overload_buffer"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:schematic",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "academycraft:schematic": "academycraft:implant_regen_cells"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:schematic",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "academycraft:schematic": "academycraft:implant_toxin_filter"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:schematic",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "academycraft:schematic": "academycraft:implant_adrenal_gland"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:schematic",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "academycraft:schematic": "academycraft:implant_grip_servos"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:schematic",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "academycraft:schematic": "academycraft:implant_servo_legs"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:schematic",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "academycraft:schematic": "academycraft:implant_subdermal_plating"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:schematic",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "academycraft:schematic": "academycraft:implant_field_coil_arms"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.04
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:schematic",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "academycraft:schematic": "academycraft:pistol"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:schematic",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "academycraft:schematic": "academycraft:assault_rifle"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:schematic",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "academycraft:schematic": "academycraft:shotgun"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:schematic",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "academycraft:schematic": "academycraft:stun_gun"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "academycraft:classified_file",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 3
+        }
+      ]
+    }
+  ],
+  "random_sequence": "academycraft:chests/city_working"
+}

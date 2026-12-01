@@ -1,0 +1,9 @@
+{
+  "type": "academycraft:city",
+  "biomes": "#academycraft:has_structure/city",
+  "step": "top_layer_modification",
+  "terrain_adaptation": "beard_thin",
+  "kind": "semi_ruin",
+  "radius": 2,
+  "spawn_overrides": {}
+}

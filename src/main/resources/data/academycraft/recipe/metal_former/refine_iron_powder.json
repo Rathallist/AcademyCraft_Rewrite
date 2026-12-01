@@ -1,0 +1,6 @@
+{
+  "type": "academycraft:metal_former",
+  "mode": "REFINE",
+  "ingredient": { "item": "minecraft:iron_ingot" },
+  "result": { "id": "academycraft:iron_powder", "count": 2 }
+}

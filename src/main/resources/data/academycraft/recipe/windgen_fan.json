@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": { "item": "academycraft:reinforced_iron_plate" },
+    "B": { "item": "minecraft:iron_bars" }
+  },
+  "pattern": [
+    " P ",
+    "PBP",
+    " P "
+  ],
+  "result": { "id": "academycraft:windgen_fan", "count": 1 }
+}

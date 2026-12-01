@@ -1,0 +1,6 @@
+{
+  "type": "academycraft:metal_former",
+  "mode": "PLATE",
+  "ingredient": { "item": "minecraft:iron_ingot" },
+  "result": { "id": "academycraft:reinforced_iron_plate", "count": 1 }
+}

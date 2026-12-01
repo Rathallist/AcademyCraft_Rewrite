@@ -1,0 +1,28 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:implant_subdermal_plating",
+  "time": 1000,
+  "pattern": [
+    "TdT",
+    "PRP",
+    "TPT"
+  ],
+  "key": {
+    "P": {
+      "item": "academycraft:crystal_pure"
+    },
+    "R": {
+      "item": "academycraft:robot_core"
+    },
+    "T": {
+      "item": "academycraft:constraint_plate"
+    },
+    "d": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "result": {
+    "id": "academycraft:implant_subdermal_plating",
+    "count": 1
+  }
+}

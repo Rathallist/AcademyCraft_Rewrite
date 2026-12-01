@@ -1,0 +1,6 @@
+{
+  "type": "academycraft:metal_former",
+  "mode": "ETCH",
+  "ingredient": { "item": "academycraft:imag_silicon_wafer" },
+  "result": { "id": "academycraft:silbarn", "count": 1 }
+}

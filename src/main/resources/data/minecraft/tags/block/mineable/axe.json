@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "academycraft:blackboard",
+    "academycraft:school_desk",
+    "academycraft:school_chair",
+    "academycraft:display_shelf"
+  ]
+}

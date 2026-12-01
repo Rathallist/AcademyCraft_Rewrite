@@ -1,0 +1,6 @@
+{
+  "type": "academycraft:metal_former",
+  "mode": "REFINE",
+  "ingredient": { "item": "academycraft:reso_ore" },
+  "result": { "id": "academycraft:reso_crystal", "count": 3 }
+}

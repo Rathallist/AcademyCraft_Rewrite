@@ -1,0 +1,31 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:implant_field_coil_arms",
+  "time": 1000,
+  "pattern": [
+    "MKM",
+    "CRC",
+    "MPM"
+  ],
+  "key": {
+    "M": {
+      "item": "academycraft:magnetic_coil"
+    },
+    "K": {
+      "item": "academycraft:calc_chip"
+    },
+    "C": {
+      "item": "academycraft:circuit_board"
+    },
+    "R": {
+      "item": "academycraft:robot_core"
+    },
+    "P": {
+      "item": "academycraft:crystal_pure"
+    }
+  },
+  "result": {
+    "id": "academycraft:implant_field_coil_arms",
+    "count": 1
+  }
+}

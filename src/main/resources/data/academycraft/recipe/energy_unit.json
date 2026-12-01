@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": { "item": "academycraft:constraint_plate" },
+    "C": { "item": "academycraft:crystal_low" },
+    "D": { "item": "academycraft:data_chip" }
+  },
+  "pattern": [
+    " P ",
+    "PCP",
+    " D "
+  ],
+  "result": { "id": "academycraft:energy_unit", "count": 1 }
+}

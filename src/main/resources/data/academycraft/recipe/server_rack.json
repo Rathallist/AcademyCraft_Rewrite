@@ -1,0 +1,31 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:server_rack",
+  "time": 600,
+  "pattern": [
+    "RCR",
+    "DFD",
+    "RIR"
+  ],
+  "key": {
+    "R": {
+      "item": "academycraft:reinforced_iron_plate"
+    },
+    "C": {
+      "item": "academycraft:calc_chip"
+    },
+    "D": {
+      "item": "academycraft:data_chip"
+    },
+    "F": {
+      "item": "academycraft:machine_frame"
+    },
+    "I": {
+      "item": "academycraft:info_component"
+    }
+  },
+  "result": {
+    "id": "academycraft:server_rack",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=south": { "model": "academycraft:block/windgen_main" },
+    "facing=west": { "model": "academycraft:block/windgen_main", "y": 90 },
+    "facing=north": { "model": "academycraft:block/windgen_main", "y": 180 },
+    "facing=east": { "model": "academycraft:block/windgen_main", "y": 270 }
+  }
+}

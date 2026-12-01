@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "academycraft:student",
+    "academycraft:judgment",
+    "academycraft:anti_skill",
+    "academycraft:mission_giver",
+    "academycraft:desk_clerk",
+    "academycraft:esper_hunter"
+  ]
+}

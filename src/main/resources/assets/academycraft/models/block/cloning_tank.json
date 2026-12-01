@@ -1,0 +1,10 @@
+{
+  "loader": "neoforge:obj",
+  "model": "academycraft:models/block/cloning_tank.obj",
+  "flip_v": true,
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "main": "academycraft:block/cloning_tank_model",
+    "particle": "academycraft:block/cloning_tank_model"
+  }
+}

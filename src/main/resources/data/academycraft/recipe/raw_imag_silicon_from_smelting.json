@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.8,
+  "ingredient": { "item": "academycraft:raw_imag_silicon" },
+  "result": { "id": "academycraft:imag_silicon_ingot" }
+}

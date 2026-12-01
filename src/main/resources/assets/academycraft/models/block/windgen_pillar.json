@@ -1,0 +1,9 @@
+{
+  "loader": "neoforge:obj",
+  "model": "academycraft:models/block/windgen_pillar.obj",
+  "flip_v": true,
+  "textures": {
+    "main": "academycraft:block/windgen_pillar_model",
+    "particle": "academycraft:block/windgen_pillar_model"
+  }
+}

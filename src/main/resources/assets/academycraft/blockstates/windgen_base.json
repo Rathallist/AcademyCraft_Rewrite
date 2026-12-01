@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=south,working=false": { "model": "academycraft:block/windgen_base_disabled" },
+    "facing=west,working=false": { "model": "academycraft:block/windgen_base_disabled", "y": 90 },
+    "facing=north,working=false": { "model": "academycraft:block/windgen_base_disabled", "y": 180 },
+    "facing=east,working=false": { "model": "academycraft:block/windgen_base_disabled", "y": 270 },
+    "facing=south,working=true": { "model": "academycraft:block/windgen_base" },
+    "facing=west,working=true": { "model": "academycraft:block/windgen_base", "y": 90 },
+    "facing=north,working=true": { "model": "academycraft:block/windgen_base", "y": 180 },
+    "facing=east,working=true": { "model": "academycraft:block/windgen_base", "y": 270 }
+  }
+}

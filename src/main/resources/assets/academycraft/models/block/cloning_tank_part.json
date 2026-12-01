@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "academycraft:block/cloning_tank_model"
+  }
+}

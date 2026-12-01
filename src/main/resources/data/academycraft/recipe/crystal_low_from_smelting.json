@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.8,
+  "ingredient": { "item": "academycraft:crystal_ore" },
+  "result": { "id": "academycraft:crystal_low" }
+}

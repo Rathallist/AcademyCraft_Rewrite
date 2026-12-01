@@ -1,0 +1,9 @@
+{
+  "loader": "neoforge:obj",
+  "model": "academycraft:models/block/windgen_fan.obj",
+  "flip_v": true,
+  "textures": {
+    "main": "academycraft:block/windgen_fan_model",
+    "particle": "academycraft:block/windgen_fan_model"
+  }
+}

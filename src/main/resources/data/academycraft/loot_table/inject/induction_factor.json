@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 4,
+      "entries": [
+        { "type": "minecraft:item", "name": "academycraft:factor_electromaster", "weight": 10 },
+        { "type": "minecraft:item", "name": "academycraft:factor_meltdowner", "weight": 10 },
+        { "type": "minecraft:item", "name": "academycraft:factor_teleporter", "weight": 10 },
+        { "type": "minecraft:item", "name": "academycraft:factor_vecmanip", "weight": 10 },
+        { "type": "minecraft:empty", "weight": 360 }
+      ]
+    }
+  ]
+}

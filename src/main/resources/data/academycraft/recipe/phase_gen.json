@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": { "item": "academycraft:crystal_low" },
+    "F": { "item": "academycraft:machine_frame" },
+    "M": { "item": "academycraft:matter_unit" }
+  },
+  "pattern": [
+    "LFL",
+    "M M"
+  ],
+  "result": { "id": "academycraft:phase_gen", "count": 1 }
+}

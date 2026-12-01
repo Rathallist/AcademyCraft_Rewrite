@@ -1,0 +1,25 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:implant_overload_buffer",
+  "time": 1200,
+  "pattern": [
+    "PEP",
+    "PRP",
+    "PEP"
+  ],
+  "key": {
+    "E": {
+      "item": "academycraft:energy_unit"
+    },
+    "P": {
+      "item": "academycraft:crystal_pure"
+    },
+    "R": {
+      "item": "academycraft:robot_core"
+    }
+  },
+  "result": {
+    "id": "academycraft:implant_overload_buffer",
+    "count": 1
+  }
+}

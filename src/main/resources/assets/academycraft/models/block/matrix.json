@@ -1,0 +1,12 @@
+{
+  "loader": "neoforge:obj",
+  "model": "academycraft:models/block/matrix.obj",
+  "flip_v": true,
+  "textures": {
+    "main": "academycraft:block/matrix_model",
+    "particle": "academycraft:block/matrix_model"
+  },
+  "visibility": {
+    "Shield": false
+  }
+}

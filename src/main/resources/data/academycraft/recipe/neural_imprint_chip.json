@@ -1,0 +1,28 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:neural_imprint_chip",
+  "time": 400,
+  "pattern": [
+    "DBD",
+    "CPC",
+    "DBD"
+  ],
+  "key": {
+    "D": {
+      "item": "academycraft:data_chip"
+    },
+    "B": {
+      "item": "academycraft:brain_component"
+    },
+    "C": {
+      "item": "academycraft:calc_chip"
+    },
+    "P": {
+      "item": "academycraft:crystal_pure"
+    }
+  },
+  "result": {
+    "id": "academycraft:neural_imprint_chip",
+    "count": 1
+  }
+}

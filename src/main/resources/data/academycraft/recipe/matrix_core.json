@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": { "item": "academycraft:crystal_low" },
+    "C": { "item": "academycraft:calc_chip" },
+    "R": { "item": "academycraft:reso_crystal" },
+    "D": { "item": "academycraft:data_chip" },
+    "E": { "item": "academycraft:energy_convert_component" }
+  },
+  "pattern": [
+    " L ",
+    "CRD",
+    " E "
+  ],
+  "result": { "id": "academycraft:matrix_core", "count": 1 }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:bio_culture_cell",
+  "time": 300,
+  "pattern": [
+    "GSG",
+    "MCM",
+    "GSG"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "S": {
+      "item": "minecraft:slime_ball"
+    },
+    "M": {
+      "item": "academycraft:matter_unit"
+    },
+    "C": {
+      "item": "academycraft:crystal_normal"
+    }
+  },
+  "result": {
+    "id": "academycraft:bio_culture_cell",
+    "count": 1
+  }
+}

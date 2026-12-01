@@ -1,0 +1,28 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:implant_reinforced_skeleton",
+  "time": 800,
+  "pattern": [
+    "TRT",
+    "dSd",
+    "TRT"
+  ],
+  "key": {
+    "R": {
+      "item": "academycraft:robot_core"
+    },
+    "S": {
+      "item": "academycraft:servo_motor"
+    },
+    "T": {
+      "item": "academycraft:constraint_plate"
+    },
+    "d": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "result": {
+    "id": "academycraft:implant_reinforced_skeleton",
+    "count": 1
+  }
+}

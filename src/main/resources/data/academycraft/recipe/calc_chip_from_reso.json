@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "academycraft:data_chip" },
+    { "item": "academycraft:reso_crystal" }
+  ],
+  "result": { "id": "academycraft:calc_chip", "count": 1 }
+}

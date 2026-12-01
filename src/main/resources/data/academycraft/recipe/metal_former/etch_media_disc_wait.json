@@ -1,0 +1,6 @@
+{
+  "type": "academycraft:metal_former",
+  "mode": "ETCH",
+  "ingredient": { "item": "minecraft:music_disc_wait" },
+  "result": { "id": "academycraft:media_disc_wait", "count": 1 }
+}

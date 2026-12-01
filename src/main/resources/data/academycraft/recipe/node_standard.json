@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": { "item": "academycraft:crystal_normal" },
+    "C": { "item": "academycraft:calc_chip" },
+    "E": { "item": "academycraft:energy_convert_component" },
+    "B": { "item": "academycraft:node_basic" }
+  },
+  "pattern": [
+    " N ",
+    "CEC",
+    " B "
+  ],
+  "result": { "id": "academycraft:node_standard", "count": 1 }
+}

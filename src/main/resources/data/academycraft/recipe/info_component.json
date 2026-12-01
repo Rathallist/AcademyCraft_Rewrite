@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": { "item": "minecraft:glowstone_dust" },
+    "D": { "item": "academycraft:data_chip" }
+  },
+  "pattern": [
+    "G",
+    "D"
+  ],
+  "result": { "id": "academycraft:info_component", "count": 1 }
+}

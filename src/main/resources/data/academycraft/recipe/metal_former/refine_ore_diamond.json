@@ -1,0 +1,6 @@
+{
+  "type": "academycraft:metal_former",
+  "mode": "REFINE",
+  "ingredient": { "tag": "c:ores/diamond" },
+  "result": { "id": "minecraft:diamond", "count": 2 }
+}

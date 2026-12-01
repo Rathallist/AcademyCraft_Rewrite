@@ -1,0 +1,34 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:implant_threat_scanner",
+  "time": 900,
+  "pattern": [
+    "KeK",
+    "PRP",
+    "CDC"
+  ],
+  "key": {
+    "C": {
+      "item": "academycraft:circuit_board"
+    },
+    "D": {
+      "item": "academycraft:data_chip"
+    },
+    "K": {
+      "item": "academycraft:calc_chip"
+    },
+    "P": {
+      "item": "academycraft:crystal_pure"
+    },
+    "R": {
+      "item": "academycraft:robot_core"
+    },
+    "e": {
+      "item": "minecraft:ender_eye"
+    }
+  },
+  "result": {
+    "id": "academycraft:implant_threat_scanner",
+    "count": 1
+  }
+}

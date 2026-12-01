@@ -1,0 +1,6 @@
+{
+  "type": "academycraft:metal_former",
+  "mode": "REFINE",
+  "ingredient": { "tag": "c:ores/emerald" },
+  "result": { "id": "minecraft:emerald", "count": 2 }
+}

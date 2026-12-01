@@ -1,0 +1,31 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:cloning_tank_advanced",
+  "time": 2400,
+  "pattern": [
+    "PNP",
+    "BTB",
+    "PMP"
+  ],
+  "key": {
+    "P": {
+      "item": "academycraft:constraint_plate"
+    },
+    "N": {
+      "item": "academycraft:neural_imprint_chip"
+    },
+    "B": {
+      "item": "academycraft:bio_culture_cell"
+    },
+    "T": {
+      "item": "academycraft:cloning_tank"
+    },
+    "M": {
+      "item": "academycraft:matrix_core_2"
+    }
+  },
+  "result": {
+    "id": "academycraft:cloning_tank_advanced",
+    "count": 1
+  }
+}

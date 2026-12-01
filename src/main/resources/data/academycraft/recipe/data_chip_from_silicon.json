@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": { "item": "minecraft:redstone" },
+    "S": { "item": "academycraft:imag_silicon_piece" }
+  },
+  "pattern": [
+    "RRR",
+    " S "
+  ],
+  "result": { "id": "academycraft:data_chip", "count": 1 }
+}

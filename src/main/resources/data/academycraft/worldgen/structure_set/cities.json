@@ -1,0 +1,22 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 40,
+    "separation": 18,
+    "salt": 1940715203
+  },
+  "structures": [
+    {
+      "structure": "academycraft:city_ruin",
+      "weight": 4
+    },
+    {
+      "structure": "academycraft:city_semi_ruin",
+      "weight": 3
+    },
+    {
+      "structure": "academycraft:city_working",
+      "weight": 2
+    }
+  ]
+}

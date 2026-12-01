@@ -1,0 +1,34 @@
+{
+  "type": "academycraft:fabricator",
+  "schematic": "academycraft:supercomputer_core",
+  "time": 2400,
+  "pattern": [
+    "DMD",
+    "BFB",
+    "CNC"
+  ],
+  "key": {
+    "D": {
+      "item": "academycraft:data_chip"
+    },
+    "M": {
+      "item": "academycraft:matrix_core"
+    },
+    "B": {
+      "item": "academycraft:brain_component"
+    },
+    "F": {
+      "item": "academycraft:machine_frame"
+    },
+    "C": {
+      "item": "academycraft:calc_chip"
+    },
+    "N": {
+      "item": "academycraft:neural_imprint_chip"
+    }
+  },
+  "result": {
+    "id": "academycraft:supercomputer_core",
+    "count": 1
+  }
+}

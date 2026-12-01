@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": { "item": "academycraft:crystal_low" },
+    "C": { "item": "academycraft:calc_chip" },
+    "F": { "item": "academycraft:machine_frame" },
+    "E": { "item": "academycraft:energy_convert_component" },
+    "M": { "item": "academycraft:matter_unit" }
+  },
+  "pattern": [
+    " L ",
+    "CFE",
+    " M "
+  ],
+  "result": { "id": "academycraft:imag_fusor", "count": 1 }
+}

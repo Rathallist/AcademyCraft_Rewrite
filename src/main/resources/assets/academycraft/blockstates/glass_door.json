@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "open=false": {
+      "model": "academycraft:block/glass_door"
+    },
+    "open=true": {
+      "model": "academycraft:block/glass_door"
+    }
+  }
+}

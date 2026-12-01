@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "entries": [
+    "academycraft:induction_factor_abandoned_mineshaft",
+    "academycraft:induction_factor_desert_pyramid",
+    "academycraft:induction_factor_jungle_temple",
+    "academycraft:induction_factor_stronghold_library",
+    "academycraft:induction_factor_simple_dungeon"
+  ]
+}

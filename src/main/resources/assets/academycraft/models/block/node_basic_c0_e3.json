@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "academycraft:block/node_top_0",
+    "side": "academycraft:block/node_basic_side_3"
+  }
+}

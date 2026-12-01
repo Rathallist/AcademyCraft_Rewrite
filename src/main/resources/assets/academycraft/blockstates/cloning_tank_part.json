@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "height=1": {
+      "model": "academycraft:block/cloning_tank_part"
+    },
+    "height=2": {
+      "model": "academycraft:block/cloning_tank_part"
+    }
+  }
+}

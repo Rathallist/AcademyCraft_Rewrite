@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "academycraft:block/machine_top",
+    "bottom": "academycraft:block/machine_bottom",
+    "side": "academycraft:block/machine_side",
+    "front": "academycraft:block/imag_fusor_front_off"
+  }
+}
